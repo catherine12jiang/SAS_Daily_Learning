@@ -1,0 +1,18 @@
+                                            international storms since 2000
+                                                 category 5 (wind>156)
+
+season  name      startdate  maxwindmph
+------  -------  ----------  ----------
+  2020  Goni     10/26/2020         195
+  2010  Haiyan   11/03/2013         195
+  2015  Dorian   08/24/2019         185
+  2012  Irma     08/30/2017         185
+  2005  Mitch    10/22/1998         180
+  2001  Katrina  08/23/2005         175
+  2018  Maria    09/16/2017         175
+                                            international storms since 2000
+                                                 category 5 (wind>156)
+
+                                            international storms since 2000
+                                                 category 5 (wind>156)
+

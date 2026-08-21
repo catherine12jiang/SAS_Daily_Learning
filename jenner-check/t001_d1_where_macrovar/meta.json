@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_d1_where_macrovar",
+  "source_file": "Day1_basic_proc/D1.sas",
+  "source_blob_sha": "3806a37a8ba35c1b4b0ff0129e1d350073bc1885",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "The %let cartype=Wagon; + PROC PRINT WHERE type=\"&cartype\" block from D1.sas, run unmodified against sashelp.cars (a Jenner built-in table already used by the author's own script) -- no substitution needed."
+}

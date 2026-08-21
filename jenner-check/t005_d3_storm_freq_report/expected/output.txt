@@ -1,0 +1,68 @@
+                                                    frequency report
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+basin                         3
+storm month                  10
+
+
+basin       Frequency    Percent
+---------------------------------
+Atlantic            4     40.00
+Pacific             4     40.00
+Indian              2     20.00
+
+storm month    Frequency    Percent
+------------------------------------
+September              3     30.00
+August                 2     20.00
+July                   2     20.00
+October                2     20.00
+June                   1     10.00
+                                                    frequency report
+
+                                            Analysis Variable : maxwindmph
+
+                                    N
+                                  Obs      Mean      Median      Minimum      Maximum
+                                  ---------------------------------------------------
+                                   10       120         125           70          160
+                                  ---------------------------------------------------
+
+                                            Analysis Variable : maxwindmph
+
+                                            N
+                          stormtype       Obs      Mean      Median      Minimum      Maximum
+                          -------------------------------------------------------------------
+                          Cyclone           2        92          92           85          100
+                          Hurricane         3       115         120           95          130
+                          Tropical_Sto      1        70          70           70           70
+                          Typhoon           4       150         150          140          160
+                          -------------------------------------------------------------------
+
+                                            Analysis Variable : maxwindmph
+
+                                           N
+                            basinname    Obs      Mean      Median      Minimum      Maximum
+                            ----------------------------------------------------------------
+                            Atlantic       4       104         108           70          130
+                            Indian         2        92          92           85          100
+                            Pacific        4       150         150          140          160
+                            ----------------------------------------------------------------
+
+                                            Analysis Variable : maxwindmph
+
+                                                   N
+                    basinname    stormtype       Obs      Mean      Median      Minimum      Maximum
+                    --------------------------------------------------------------------------------
+                    Atlantic     Hurricane         3       115         120           95          130
+
+                                 Tropical_Sto      1        70          70           70           70
+
+                    Indian       Cyclone           2        92          92           85          100
+
+                    Pacific      Typhoon           4       150         150          140          160
+                    --------------------------------------------------------------------------------
+

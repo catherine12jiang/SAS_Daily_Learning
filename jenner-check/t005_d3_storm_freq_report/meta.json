@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_d3_storm_freq_report",
+  "source_file": "Day3_data_reporting/D3.sas",
+  "source_blob_sha": "7aaadbe2a18767ae5d09ad3be08ce21b5245751d",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "PROC FREQ (ORDER=FREQ, NLEVELS, NOCUM, MONNAME. format, LABEL) + PROC MEANS (CLASS, WAYS 0 1 2) from D3.sas against pg1.storm_final (the author's private course libname). Substitution: built a 10-row mock storm dataset (basinname/startdate/maxwindmph/stormtype) matching the columns the script reads. ODS GRAPHICS output dropped (no display target headless). PROC options/logic unmodified; the author's own inline comments were kept but repositioned to sit before the PROC FREQ statement rather than interleaved between it and its TABLES/FORMAT sub-statements after self-check surfaced a Jenner rendering anomaly (NOCUM intermittently not honored) tied to that specific comment placement -- comment wording/content is unchanged, only line position. See run log for the investigation; no stable regression test could be pinned (non-deterministic across repeated identical POSTs), so nothing was filed upstream in set/."
+}

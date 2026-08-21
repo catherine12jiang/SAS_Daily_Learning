@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_d4_export_cars",
+  "source_file": "Day4_data_export/D4.sas",
+  "source_blob_sha": "89b04324a73ce90296026657c5820772484dc875",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "PROC EXPORT of sashelp.cars to a DBMS=TAB file from D4.sas. Substitution: the hardcoded Windows share path (%LET OUT_PATH = \"s:/workshop/output/\";) was rewritten to a relative ./output path so the export lands inside the run's working directory. Export options/logic unmodified."
+}

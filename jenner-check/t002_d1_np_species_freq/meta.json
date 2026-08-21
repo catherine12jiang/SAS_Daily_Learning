@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_d1_np_species_freq",
+  "source_file": "Day1_basic_proc/D1.sas",
+  "source_blob_sha": "3806a37a8ba35c1b4b0ff0129e1d350073bc1885",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "PROC FREQ + PROC PRINT with WHERE ... LIKE against pg1.np_species (the author's private course libname), macro variables &ParkCode/&SpeciesCat unchanged. Substitution: built a 10-row mock species dataset (Species_ID/Category/Scientific_Name/Common_Names/Abundance/Conservation_Status) matching the columns the script reads, sized so the ParkCode/SpeciesCat WHERE filter has both matching and non-matching rows."
+}

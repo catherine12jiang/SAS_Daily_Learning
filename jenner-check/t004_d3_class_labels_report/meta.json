@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_d3_class_labels_report",
+  "source_file": "Day3_data_reporting/D3.sas",
+  "source_blob_sha": "7aaadbe2a18767ae5d09ad3be08ce21b5245751d",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "TITLE/FOOTNOTE + macro-variable-in-title report from D3.sas against pg1.class_birthdate (the author's private course libname). Substitution: built a 6-row mock class roster (name/age) matching the columns the script prints and filters on. Title/footnote text and the %let age=13; WHERE filter are unmodified."
+}
