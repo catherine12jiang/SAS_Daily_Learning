@@ -1,0 +1,25 @@
+                                                      class report
+                                                          age
+
+
+  Obs   name  age
+    1  Alice   13
+    2  Bob     12
+    3  Carla   13
+    4  Derek   14
+    5  Ellie   13
+    6  Frank   11
+
+
+school use only
+                                                      class report
+                                                         age=13
+
+
+  Obs   name  age
+    1  Alice   13
+    3  Carla   13
+    5  Ellie   13
+
+
+school use only

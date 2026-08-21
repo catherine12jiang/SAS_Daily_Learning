@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_d2_conditional_pressuregroup",
+  "source_file": "Day2_data_prepration/D2.sas",
+  "source_blob_sha": "ec953ca9c54b8ef4542c58a2a1dd5ae4d19f20f3",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "Conditional processing (IF-THEN pressuregroup assignment, including the missing-value-sorts-lowest edge case) from D2.sas against pg1.storm_summary (the author's private course libname). Substitution: built an 8-row mock storm dataset (season/minpressure) covering a missing minpressure row so the script's own missing-value branch is actually exercised. IF-THEN logic copied verbatim, including that minpressure values between 0 and 920 are left as missing pressuregroup -- that is the author's own script behavior, not something this bundle fixes."
+}

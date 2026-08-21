@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_d5_proc_sql_storms",
+  "source_file": "Day5_proc_sql/D5.sas",
+  "source_blob_sha": "7fd6678ddad716cdd22f5c1bb1aae3d3f7c0043a",
+  "source_commit": "8a695e19e417042cd02dd3a4c9373c0bd010182f",
+  "notes": "PROC SQL SELECT (with the PROPCASE function applied to a column, a WHERE + ORDER BY) and a CREATE TABLE ... AS SELECT + DROP TABLE from D5.sas, against pg1.storm_final / pg1.class_birthdate (the author's private course libnames). Substitution: built small mock storm (season/name/startdate/maxwindmph) and class (name/age/height) datasets matching the columns the queries read, sized so both WHERE filters (season>2000, age>14) have matching and non-matching rows. Query logic unmodified."
+}

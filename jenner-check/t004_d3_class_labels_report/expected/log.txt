@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA class_birthdate
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote class_birthdate (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to class report.
+NOTE: Option TITLE2 changed to age.
+NOTE: Option FOOTNOTE1 changed to school use only.
+NOTE: PROC PRINT data=class_birthdate
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables
+NOTE: Option TITLE changed to class report.
+NOTE: Option TITLE2 changed to age=13.
+NOTE: Option FOOTNOTE1 changed to school use only.
+NOTE: PROC PRINT data=class_birthdate
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

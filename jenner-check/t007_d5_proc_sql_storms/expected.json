@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T05:50:00Z",
+  "_captured_run_id": "r_42302625e89e4f9eb4b92597ee472b0a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table work.myclass created.",
+    "NOTE: Table work.myclass has been dropped."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

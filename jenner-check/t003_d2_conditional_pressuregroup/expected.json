@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T05:45:00Z",
+  "_captured_run_id": "r_8d43145ad1174282a1d6237c55056c3f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote storm_new (8 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

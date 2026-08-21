@@ -1,0 +1,23 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Abundance    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Common               3     50.00            3        50.00
+Rare                 2     33.33            5        83.33
+Uncommon             1     16.67            6       100.00
+
+                                                 Cumulative    Cumulative
+Conservation_Status    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+Endangered                     1     16.67            1        16.67
+Least_Concern                  5     83.33            6       100.00
+
+  Obs  Species_ID  Category     Scientific_Name      Common_Names
+    1  ZION-1001   Bird      Turdus_migratorius  American_Robin
+    2  ZION-1002   Bird      Corvus_corax        Common_Raven
+    3  ZION-1003   Bird      Buteo_jamaicensis   Red-tailed_Hawk
+    5  ZION-1005   Bird      Aquila_chrysaetos   Golden_Eagle
+    6  ZION-1006   Bird      Falco_peregrinus    Peregrine_Falcon
+    8  ZION-1008   Bird      Cathartes_aura      Turkey_Vulture
+
